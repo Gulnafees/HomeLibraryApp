@@ -1,0 +1,5 @@
+@echo off
+setlocal
+title HomeLibrary - Creating Windows Installer
+powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0package.ps1"
+exit /b %errorlevel%

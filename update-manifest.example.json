@@ -1,0 +1,7 @@
+{
+  "version": "2.1.3",
+  "name": "HomeLibraryApp v2.1.3",
+  "notes": "Paste your release notes here.\nKeep this file public if you want the app to read it directly.",
+  "releaseUrl": "https://github.com/<user>/<repo>/releases/tag/v2.1.3",
+  "downloadUrl": "https://github.com/<user>/<repo>/releases/download/v2.1.3/HomeLibrary-2.1.3.exe"
+}
